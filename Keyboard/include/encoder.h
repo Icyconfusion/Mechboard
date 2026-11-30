@@ -1,3 +1,0 @@
-void initEncoders();
-
-void handleEncoders();

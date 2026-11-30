@@ -1,3 +1,0 @@
-void initOLED();
-
-void handleOLED();

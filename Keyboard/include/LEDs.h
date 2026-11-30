@@ -1,3 +1,0 @@
-void runRGB();
-
-void ledModeHandler();
